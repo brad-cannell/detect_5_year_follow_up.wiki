@@ -1,6 +1,6 @@
-# **Data Access and Use**
+## **Data Use**
 
-This project uses two primary, protected datasets for its analysis:
+Unique Person Identification uses two primary, protected datasets for its analysis:
 
 1.  **DETECT Follow-up Interview (MedStar) Data:** This dataset includes participant demographic information, interview responses, and observational measures collected for the DETECT study.
 2.  **Adult Protective Services (APS) Data:** The primary file used for this analysis is **`Clients.xlsx`**, which contains client-level records from APS.
