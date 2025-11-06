@@ -26,7 +26,7 @@ After receiving access, you can find the data and corresponding documentation in
     `.../DETECT Follow-up Interview Data Shared/data/DETECT Shared with APS/Clients.xlsx`
 
 * **MedStar (DETECT FU) Data:**
-    The MedStar records were originally from Filemaker Pro. The raw data files used for import are stored in the primary data folder.
+    `Shared Documents/DETECT R01 2018/02 Shared Folders/DETECT Follow-up Interview Data Shared/data/filemaker_pro_exports`
 
 * **Data Notes & Documentation:**
     Detailed notes and documentation for all datasets are located in the task notes folder:
